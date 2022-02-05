@@ -1,1 +1,1 @@
-Welcome to the LFJ-LFM wiki!
+Welcome to the LFJ-LFM wiki! :)
