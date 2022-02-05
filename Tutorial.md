@@ -39,8 +39,14 @@ In the end, you can get a report of the total needed time and which machine did 
 User.report()
 
 
+Finally, it is necessary to mention that under equal conditions in the selection of tasks, a task is selected that has more processing time
+
+
 There are other methods that can be used. You can see the code and learn them yourself:)
 Have fun.
+
+
+
 
 
 
